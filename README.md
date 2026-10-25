@@ -8,7 +8,6 @@ dropout: 0.30
 batch_size: 16
 AdamW:
     lr = 3e-4
-    weight_decay = 1e-4
 Scheduler:
     CosineAnnealingLR
     T_max = 40
