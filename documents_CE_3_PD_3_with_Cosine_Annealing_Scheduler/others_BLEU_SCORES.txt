@@ -7,6 +7,9 @@ loss_fn = nn.CrossEntropyLoss(ignore_index=pad_token, label_smoothing=0.1)
 1680/420 datasplit, seq_len = 600
 batch_size: 16
 
+
+This set up appears to be give worst metric results reported here at higher epochs even though TL,TA,VL, VA are improving
+
 ============================================================================================================================
 475: Ìwádìí ọjọ́ iwájú yẹ kí ó lo àwọn àwòrán gígùn láti ṣàfihàn àwọn ìyípadà ìgbà díẹ̀ nínú ìwà ìdènà ibà ní ọ̀nà tí ó dára jù. 
 ASR @epoch166: ìwájú ọjọ́ ẹ̀wájú yẹ̀ kí ó lọ́wọ́ àwọn ọ̀rọ̀ gẹ́gọ̀ọ́ láti ṣọ̀fí àwọn ìyìpẹ̀dá ìgbàgẹ́ mi máa ń wá ìdínú ìbà ní ọ̀la tí ó dára jù.
@@ -51,7 +54,7 @@ F-score: 0.3448275862068966
 --------------------------------------------------------------------------------------------------------------
 ============================================================================================================================
 443: Àwárí yìí bá àwọn ìwádìí mìíràn tí wọ́n ń ròyìn wíwọlé sí ITN káàkiri lẹ́yìn ìsapá ìṣàkóso ibà orílẹ̀-èdè tí ó lágbára [ẹ̀ẹ́dógún, ẹ̀rìndínlógún].
-àwọn arèyí ìgbà àwọn ìwádìí mìíràn tí wọ́n rọ̀ yìí bí wọ́n ní ṣe àìtíyẹn káàkirùn bẹ́ẹ̀yìí ṣàpára ayẹyẹ àkóso ìgbà orílẹ̀-èdè tí ó lápára ẹ̀dọ́gbọ́n, ẹ̀rídìlọ́gbọ̀n
+ASR @epoch192: àwọn arèyí ìgbà àwọn ìwádìí mìíràn tí wọ́n rọ̀ yìí bí wọ́n ní ṣe àìtíyẹn káàkirùn bẹ́ẹ̀yìí ṣàpára ayẹyẹ àkóso ìgbà orílẹ̀-èdè tí ó lápára ẹ̀dọ́gbọ́n, ẹ̀rídìlọ́gbọ̀n
 
 Unnormalised
 Àwárí yìí bá àwọn ìwádìí mìíràn tí wọ́n ń ròyìn wíwọlé sí ITN káàkiri lẹ́yìn ìsapá ìṣàkóso ibà orílẹ̀-èdè tí ó lágbára [ẹ̀ẹ́dógún, ẹ̀rìndínlógún].
@@ -70,9 +73,86 @@ Recall: 0.3333333333333333
 Precision: 0.2962962962962963
 F-score: 0.3137254901960785
 ============================================================================================================================
+445: Síbẹ̀síbẹ̀, ìbáṣepọ̀ tí ó yàtọ̀ láàrín ẹ̀kọ́ àti lílo àpapọ̀ tí a ròyìn yàtọ̀ sí ìbáṣepọ̀ rere láàrín ẹ̀kọ́ àti ìmọ̀.
+ASR @epoch220: sàpẹ́ pẹ̀ gbaṣepọ̀ tí ó yàtọ̀ láàrẹ́ ẹ̀kọ́ àti ìrìlú àpapọ̀ láàrùn ìyá tó sì gbaṣepọ̀ mèrì láàrì ẹ̀kọ́ àti ìrìlú.
+
+Unnormalised
+Síbẹ̀síbẹ̀, ìbáṣepọ̀ tí ó yàtọ̀ láàrín ẹ̀kọ́ àti lílo àpapọ̀ tí a ròyìn yàtọ̀ sí ìbáṣepọ̀ rere láàrín ẹ̀kọ́ àti ìmọ̀.
+sàpẹ́ pẹ̀ gbaṣepọ̀ tí ó yàtọ̀ láàrẹ́ ẹ̀kọ́ àti ìrìlú àpapọ̀ láàrùn ìyá tó sì gbaṣepọ̀ mèrì láàrì ẹ̀kọ́ àti ìrìlú.
+Normalised
+['sibesibe ibasepo ti o yato laarin eko ati lilo apapo ti a royin yato si ibasepo rere laarin eko ati imo']
+['sape pe gbasepo ti o yato laare eko ati irilu apapo laarun iya to si gbasepo meri laari eko ati irilu']
+BLEU score: 10.580331550093845
+WER: 0.6190476190476191
+CER: 0.27184466019417475
+
+ROUGE-L Results:
+LCS Length: 9
+LCS Sequence: ti o yato eko ati apapo si eko ati
+Recall: 0.42857142857142855
+Precision: 0.42857142857142855
+F-score: 0.42857142857142855
 ============================================================================================================================
+491: Geneva: Switzerland: Àjọ Ìlera Àgbáyé; ẹgbẹrun mèjì ati mẹ̀rinlélogún.
+ASR @epoch234: jeni ba seed salami, ajo ilera gboye ẹgbọrọ meji ati mẹri le lo gbọn.
+
+Unnormalised
+Geneva: Switzerland: Àjọ Ìlera Àgbáyé; ẹgbẹrun mèjì ati mẹ̀rinlélogún
+jeni ba seed salami, ajo ilera gboye ẹgbọrọ meji ati mẹri le lo gbọn.
+Normalised
+['geneva switzerland ajo ilera agbaye egberun meji ati merinlelogun']
+['jeni ba seed salami ajo ilera gboye egboro meji ati meri le lo gbon']
+BLEU score: 8.032276872815308
+WER: 1.1111111111111112
+CER: 0.3384615384615385
+
+ROUGE-L Results:
+LCS Length: 4
+LCS Sequence: ajo ilera meji ati
+Recall: 0.4444444444444444
+Precision: 0.2857142857142857
+F-score: 0.34782608695652173
 ============================================================================================================================
+476: Ilé-iṣẹ́ Ìlera Nàìjíríà (MOH) àti Ètò Ìparẹ́ Ibà Ibà Ibà Orílẹ̀-èdè (NMEP) lè ṣe pàtàkì Alao àti àwọn ẹlẹgbẹ́ rẹ̀.
+ASR @epoch276: ilé-iṣẹ̀ ẹ̀yíràn nàìjíríà rẹ̀ bóyìí ṣe àti ìtura ìpàrẹ̀ ìgbà nígbà àìbíwọ̀n mi ní ilé-nigbí lẹ́bí wọ́n sàpíàláwọ̀ sí àwọn ẹlọ́pọ̀ yàrá
+
+Unnormalised
+Ilé-iṣẹ́ Ìlera Nàìjíríà (MOH) àti Ètò Ìparẹ́ Ibà Ibà Ibà Orílẹ̀-èdè (NMEP) lè ṣe pàtàkì Alao àti àwọn ẹlẹgbẹ́ rẹ̀.
+ilé-iṣẹ̀ ẹ̀yíràn nàìjíríà rẹ̀ bóyìí ṣe àti ìtura ìpàrẹ̀ ìgbà nígbà àìbíwọ̀n mi ní ilé-nigbí lẹ́bí wọ́n sàpíàláwọ̀ sí àwọn ẹlọ́pọ̀ yàrá
+Normalised
+['ileise ilera naijiria moh ati eto ipare iba iba iba orileede nmep le se pataki alao ati awon elegbe re']
+['ileise eyiran naijiria re boyii se ati itura ipare igba nigba aibiwon mi ni ilenigbi lebi won sapialawo si awon elopo yara']
+BLEU score: 2.8094617486126277
+WER: 0.85
+CER: 0.5686274509803921
+
+ROUGE-L Results:
+LCS Length: 5
+LCS Sequence: ileise naijiria se ati awon
+Recall: 0.25
+Precision: 0.22727272727272727
+F-score: 0.23809523809523808
 ============================================================================================================================
+461: Àwọn ìdí mélòó kan nìyí tí ìfarahàn àwọn oníròyìn kò fi ní ìsopọ̀ pàtàkì pẹ̀lú ìwà wíwá ìtọ́jú nínú ìwádìí yìí.
+ASR @epoch299: awọn ètìbẹ̀ gbẹ̀rún kọrin ìtàgígbàra awọn ìròyìn gbẹ̀rún ènìyàn iṣù tó pàtàgígbẹ̀rún ayìwáyìí sọ̀síwọ̀n ni ẹni wàájì
+
+Unnormalised
+Àwọn ìdí mélòó kan nìyí tí ìfarahàn àwọn oníròyìn kò fi ní ìsopọ̀ pàtàkì pẹ̀lú ìwà wíwá ìtọ́jú nínú ìwádìí yìí.
+awọn ètìbẹ̀ gbẹ̀rún kọrin ìtàgígbàra awọn ìròyìn gbẹ̀rún ènìyàn iṣù tó pàtàgígbẹ̀rún ayìwáyìí sọ̀síwọ̀n ni ẹni wàájì
+Normalised
+['awon idi meloo kan niyi ti ifarahan awon oniroyin ko fi ni isopo pataki pelu iwa wiwa itoju ninu iwadii yii']
+['awon etibe gberun korin itagigbara awon iroyin gberun eniyan isu to patagigberun ayiwayii sosiwon ni eni waaji']
+BLEU score: 2.3787638700239504
+WER: 0.9047619047619048
+CER: 0.5887850467289719
+
+ROUGE-L Results:
+LCS Length: 3
+LCS Sequence: awon awon ni
+Recall: 0.14285714285714285
+Precision: 0.17647058823529413
+F-score: 0.15789473684210528
+
 ============================================================================================================================
 ============================================================================================================================
 ============================================================================================================================
